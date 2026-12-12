@@ -1,0 +1,10 @@
+- name: Prepare Release Folder (.jar + .cfg)
+        run: |
+          CFG_FILE=$(find . -path "./release" -prune -o -name "fazik_soft.cfg" -print | head -n 1)
+          JSON_FILE=$(find . -path "./release" -prune -o -name "fazik_soft_config.json" -print | head -n 1)
+          mkdir -p release/mods
+          mkdir -p release/config/fazik_soft
+          JAR_FILE=$(find "$MOD_DIR/build/libs" -maxdepth 1 -name "fazik_soft-*.jar" ! -name "*-sources.jar" | head -n 1)
+          cp "$JAR_FILE" release/mods/
+          if [ -n "$CFG_FILE" ]; then cp "$CFG_FILE" release/config/fazik_soft/; fi
+          if [ -n "$JSON_FILE" ]; then cp "$JSON_FILE" release/config/fazik_soft/; fi
