@@ -1,0 +1,28 @@
+FAZIK_SOFT (1.21.4 / 1.20+ Mos) — GITHUB ORQALI .JAR YIG'ISH QO'LLANMASI
+===============================================================================
+
+Ushbu ZIP arxiv GitHub Actions uchun 100% tayyor qilingan! Kompyuteringizga
+Java yoki Gradle o'rnatishingiz SHART EMAS — GitHub o'zi bepulga .jar yasab beradi.
+
+1-QADAM: GITHUB'DA .JAR FAYLNI YIG'ISH
+-------------------------------------------------------------------------------
+1. GitHub.com saytida yangi repository oching (masalan: "fazik-soft").
+2. Ushbu ZIP arxivni kompyuteringizda oching (Extract / Raspakovka qiling).
+3. Ichidagi "config/" va "fabric-mod-source/" papkalarini GitHub repository'ga yuklang.
+4. Agar brauzer ".github" papkasini yuklamagan bo'lsa:
+   GitHub'da "Add file -> Create new file" bosing, nomini:
+   .github/workflows/main.yml
+   deb yozing va ichiga "github-workflow-copy.yml" faylidagi matnni qo'ying!
+5. GitHub'da "Actions" bo'limiga kiring -> "Build FAZIK_SOFT (.jar + .cfg)"
+   tugashini kuting va pastdagi "Artifacts" dan tayyor .jar + .cfg ni yuklab oling!
+
+2-QADAM: TLAUNCHER / .MINECRAFT ICHIGA TASHLASH
+-------------------------------------------------------------------------------
+Yuklab olingan arxiv ichida tayyor "mods/" va "config/" papkalari bo'ladi:
+1. TLauncher'da Minecraft 1.21.4 (Fabric) versiyasini tanlang.
+2. "mods/fazik_soft-1.0.0.jar" va Fabric API (.jar) ni "%appdata%\.minecraft\mods\" ga tashlang.
+3. "config/fazik_soft/" papkasini "%appdata%\.minecraft\config\" ga tashlang.
+
+O'yinda Right Shift tugmasini bossangiz FAZIK_SOFT menyusi ochiladi.
+Server: play.fazik.uz | Telegram: @fazik_server
+100% halol, zararli funksiyalarsiz va Staffs bo'limisiz!
